@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu de Hiperlinks Neon</title>
+    <style>
+        /* Configuração Base do Corpo */
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 12px;
+            box-sizing: border-box;
+        }
+
+        /* Container Principal */
+        .menu-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        /* Estilo Base dos Botões (Links) */
+        .neon-box {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            font-size: 24px;
+            letter-spacing: 2px;
+            padding: 15px 20px;
+            border: 3px solid transparent;
+            border-radius: 5px;
+            background-color: transparent;
+            transition: all 0.3s ease-in-out;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent; /* Remove o flash cinza do Android/iOS ao tocar */
+        }
+
+        /* Alternância de Cores Conforme o Layout */
+        
+        /* Itens Ímpares: Ciano (texto, prólogo, Ato 2) */
+        .menu-container a:nth-child(odd) {
+            color: #00ffff;
+            border-color: #00ffff;
+        }
+        /* Efeito Hover/Touch Ciano */
+        .menu-container a:nth-child(odd):hover,
+        .menu-container a:nth-child(odd):active {
+            background-color: #00ffff;
+            color: #000000;
+            box-shadow: 0 0 15px #00ffff, 0 0 30px #00ffff;
+            text-shadow: none;
+        }
+
+        /* Itens Pares: Rosa Choque (Ato 1, Ato 3) */
+        .menu-container a:nth-child(even) {
+            color: #ff007f;
+            border-color: #ff007f;
+        }
+        /* Efeito Hover/Touch Rosa Choque */
+        .menu-container a:nth-child(even):hover,
+        .menu-container a:nth-child(even):active {
+            background-color: #ff007f;
+            color: #000000;
+            box-shadow: 0 0 15px #ff007f, 0 0 30px #ff007f;
+            text-shadow: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <!-- Substitua o '#' pelo link de destino de cada página -->
+        <a class="neon-box">Abaixo você encontrará as principais missões de Cyberpunk 2077</a>
+        <a href="prologo.html" class="neon-box">prólogo</a>
+        <a href="atoum.html" class="neon-box">Ato 1</a>
+        <a href="atodois.html" class="neon-box">Ato 2</a>
+        <a href="finais.html" class="neon-box">Ato 3</a>
+        <a href="cyberwiki.html" class="neon-box">Home</a>
+    </div>
+
+</body>
+</html>

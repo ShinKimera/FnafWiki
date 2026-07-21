@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English</title>
+    <style>
+        /* Configurações Globais */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #000000;
+            color: #ff1493; /* Rosa Choque (Deep Pink) */
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Container Principal */
+        .container {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* Estilização dos Banners */
+        .banner {
+            width: 100%;
+            height: 180px;
+            border: 2px solid #ff1493; /* Borda Rosa Choque */
+            background-color: transparent;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            text-transform: capitalize;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Efeito de Brilho e Preenchimento Rosa */
+        .banner:hover, .banner:active {
+            background-color: #ff1493; /* Preenche com Rosa Choque */
+            color: #000000; /* Texto fica preto no preenchimento */
+            box-shadow: 0 0 20px #ff1493, 0 0 40px #ff1493; /* Brilho Neon Rosa */
+        }
+
+        /* Posicionamento do segundo banner */
+        .banner.bottom {
+            align-items: flex-end;
+            justify-content: flex-end;
+            padding: 20px;
+        }
+
+        /* Estilização do Texto Central */
+        .texto-central {
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Banner Superior -->
+        <div class="banner">
+          <img src="cyberpunk.gif" width="100%" height="100%" object-fit="cover">
+        </div>
+
+        <!-- Texto Central -->
+        <div class="texto-central">
+          This is an independent wiki for the game Cyberpunk 2077, written entirely in Portuguese for a school project! Dive into the universe of this futuristic dystopia, discover facts, and—most importantly—appreciate the work and its creators just as much as I do.
+        </div>
+        Click here to go to <a href="cyberwiki.html">Home</a>
+
+        <!-- Banner Inferior -->
+        <div class="banner bottom">
+          <img src="prettyglitch.gif" width="100%" height="100%" object-fit="cover">
+        </div>
+    </div>
+
+</body>
+</html>

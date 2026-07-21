@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberwiki</title>
+    <style>
+        /* Reset e Fundo Preto */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            padding: 12px;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        /* Estilo Base de todos os Blocos */
+        .block {
+            background-color: #050505;
+            padding: 18px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.25s ease-in-out;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-decoration: none;
+        }
+
+        /* Variação de Cor: CIANO (Bordas e Textos) */
+        .cyan-theme {
+            border: 2px solid #00ffff;
+            color: #00ffff;
+        }
+        /* Efeito de Brilho Ciano Ativo ao Passar o Mouse */
+        .cyan-theme:hover {
+            background-color: #00ffff;
+            color: #000000;
+            box-shadow: 0 0 20px #00ffff, 0 0 40px rgba(0, 255, 255, 0.6);
+        }
+
+        /* Variação de Cor: ROSA CHOQUE (Bordas e Textos) */
+        .pink-theme {
+            border: 2px solid #ff1493;
+            color: #ff1493;
+        }
+        /* Efeito de Brilho Rosa Ativo ao Passar o Mouse */
+        .pink-theme:hover {
+            background-color: #ff1493;
+            color: #ffffff;
+            box-shadow: 0 0 20px #ff1493, 0 0 40px rgba(255, 20, 147, 0.6);
+        }
+
+        /* Grid de Navegação (2 por Linha) */
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        /* Ajuste do tamanho das seções de imagem */
+        .image-container {
+            min-height: 110px;
+        }
+        .large-image {
+            min-height: 220px;
+        }
+
+        /* Tag de imagem oculta ou transparente por padrão (Pronta para uso) */
+        .image-placeholder {
+            width: 100%;
+            height: auto;
+            max-height: 100%;
+            object-fit: cover;
+            display: none; /* Altere para 'block' quando adicionar um link real em 'src' */
+            margin-top: 5px;
+        }
+
+        /* Grid de imagens inferiores (2 colunas no rodapé) */
+        .footer-images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <!-- LOGO / IMAGEM SUPERIOR -->
+        <header class="block pink-theme image-container">
+            <!--Imagens-->
+            <img class="image-container" src="cyberwikilogo.png" width="100%" height="100%" object-fit="cover">
+        </header>
+
+        <!-- BOTÕES DE NAVEGAÇÃO SUPERIORES (Grid 2x2) -->
+        <nav class="nav-grid">
+            <a href="sobrewiki.html" class="block cyan-theme">Sobre a Wiki</a>
+            <a href="missoes.html" class="block cyan-theme">Missões</a>
+            <a href="personagens.html" class="block cyan-theme">Personagens</a>
+            <a href="locais.html" class="block cyan-theme">Locais</a>
+        </nav>
+
+        <!-- BOTÃO CRÉDITOS (Largura Total) -->
+        <a href="criadores.html" class="block cyan-theme">Créditos</a>
+        <a href="sobre.html" class="block cyan-theme">Sobre Cyberpunk 2077</a>
+
+        <!-- BANNER DO MEIO / IMAGENS GRANDE -->
+        <section class="block pink-theme large-image">
+            
+            <img class="image-container" src="bannerone.jpg" width="100%" height="100%" object-fit="cover">
+        </section>
+
+        <!-- MENU LATERAL (Botão Ciano) -->
+        <div class="block cyan-theme">
+          Links úteis
+        </div>
+
+        <!-- CONTEÚDO / NOTÍCIAS (Botão Rosa) -->
+        <div class="block pink-theme"><a href="Conteudo.html">Conteúdo / Notícias</a></div>
+
+        <!-- DESTAQUES (Botão Ciano) -->
+        <div class="block cyan-theme"><a href="destaques.html">Destaques</a></div>
+
+        <!-- IMAGENS INFERIORES (Duas Colunas no Rodapé) -->
+        <div class="footer-images">
+            <div class="block pink-theme image-container">
+                
+                <img class="image-container" src="rodapeum.jpg" width="100%" height="100%" object-fit="cover">
+            </div>
+            <div class="block pink-theme image-container">
+                
+                <img class="image-container" src="rodapedois.jpg" width="100%" height="100%" object-fit="cover">
+            </div>
+            <div class="block pink-theme">Cyberwiki©2026</div>
+        </div>
+
+    </div>
+
+</body>
+</html>

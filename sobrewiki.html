@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Languages</title>
+    <style>
+        /* Configurações Globais */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #121212;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* Container Principal */
+        .container {
+            width: 100%;
+            max-width: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        /* Elementos Base (Botões e Banner) */
+        .box {
+            width: 100%;
+            border-width: 3px;
+            border-style: solid;
+            border-radius: 0;
+            background-color: transparent;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: lowercase;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        /* Banner Específico */
+        .banner-box {
+            height: 180px;
+            overflow: hidden;
+            padding: 0;
+        }
+
+        .banner-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Botões de Idioma */
+        .lang-btn {
+            height: 65px;
+        }
+
+        /* Estilo Ciano (Alternado) */
+        .cyan-style {
+            border-color: #00f0ff;
+            color: #00f0ff;
+            text-shadow: 0 0 5px rgba(0, 240, 255, 0.3);
+        }
+
+        /* Efeito de Toque/Hover Ciano */
+        .cyan-style:hover, 
+        .cyan-style:active {
+            background-color: #00f0ff;
+            color: #121212;
+            box-shadow: 0 0 20px #00f0ff;
+            text-shadow: none;
+        }
+
+        /* Estilo Rosa Choque (Alternado) */
+        .pink-style {
+            border-color: #ff007f;
+            color: #ff007f;
+            text-shadow: 0 0 5px rgba(255, 0, 127, 0.3);
+        }
+
+        /* Efeito de Toque/Hover Rosa */
+        .pink-style:hover, 
+        .pink-style:active {
+            background-color: #ff007f;
+            color: #121212;
+            box-shadow: 0 0 20px #ff007f;
+            text-shadow: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Banner Principal com Tag de Imagem -->
+        <div class="box banner-box cyan-style">
+            <img src="nightcity.gif" width="100%" height="100%" object-fit="cover">
+        </div>
+
+        <!-- Botões de Idioma com Cores Alternadas -->
+        <a href="portugues.html" class="box lang-btn pink-style">Português</a>
+        <a href="english.html" class="box lang-btn cyan-style">English</a>
+        <a href="espanol.html" class="box lang-btn pink-style">Español</a>
+        <a href="deutsch.html" class="box lang-btn cyan-style">Deutsch</a>
+    </div>
+
+</body>
+</html>
